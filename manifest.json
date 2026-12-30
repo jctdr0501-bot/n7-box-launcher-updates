@@ -1,11 +1,11 @@
 {
-  "version": "1.2.3",
-  "versionCode": 12030,
-  "file": "pkg-d4623a130313521f.enc",
-  "sha256": "d4623a130313521f5501f7f1668339717567e7694c30b4a1cd9af9e727a8b9e1",
-  "size": 292003,
-  "iv": "pKtJrPBaAl0Vk7bE",
-  "key": "VALrby9JtTuARM44PqnFw1EyaokSau/etqTlFlx3NLw=",
-  "notes": "修正上下顛倒：導航先開佔上區、桌面再進下區，顛倒自動交換；權限未開桌面大橫幅引導開啟頂列快捷鍵",
-  "signature": "MEYCIQCjgf+GP8/i9XHYmVjVXFgBn9ZCN+hVNZLTgUsarUOsIAIhAMLSFAtUfOAaW4jbEndKxf6jW0XbLek42jkRTsBddfoJ"
+  "version": "1.2.4",
+  "versionCode": 12040,
+  "file": "pkg-4cc27c7bb32f78fc.enc",
+  "sha256": "4cc27c7bb32f78fc07a5cae816d9110c6b49bb797928f23aee0a0fc61512446c",
+  "size": 300195,
+  "iv": "oMUwA80roKJSyF3z",
+  "key": "EJpkwaPtaXPLZ+VmYORdIG7zrF3E0InT3kHguWgsQjQ=",
+  "notes": "頂列改置中迷你按鍵列不遮App、一按就反應、無障礙狀態即時刷新；修設定點了沒反應/設定頁空白/全螢幕沒功能/恢復分屏來回跳/橫幅裁切",
+  "signature": "MEYCIQDUPwa2zE3zewJQ8C+UYwMRjzzZ02rjMWjHhSOjYfFMmQIhANCOU/1ncW3oOsUuhUcSJgXA04HdhD6xlFwexiT80q5c"
 }
