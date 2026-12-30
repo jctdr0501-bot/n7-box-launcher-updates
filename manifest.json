@@ -1,11 +1,11 @@
 {
-  "version": "1.2.4",
-  "versionCode": 12040,
-  "file": "pkg-4cc27c7bb32f78fc.enc",
-  "sha256": "4cc27c7bb32f78fc07a5cae816d9110c6b49bb797928f23aee0a0fc61512446c",
-  "size": 300195,
-  "iv": "oMUwA80roKJSyF3z",
-  "key": "EJpkwaPtaXPLZ+VmYORdIG7zrF3E0InT3kHguWgsQjQ=",
-  "notes": "頂列改置中迷你按鍵列不遮App、一按就反應、無障礙狀態即時刷新；修設定點了沒反應/設定頁空白/全螢幕沒功能/恢復分屏來回跳/橫幅裁切",
-  "signature": "MEYCIQDUPwa2zE3zewJQ8C+UYwMRjzzZ02rjMWjHhSOjYfFMmQIhANCOU/1ncW3oOsUuhUcSJgXA04HdhD6xlFwexiT80q5c"
+  "version": "1.2.5",
+  "versionCode": 12050,
+  "file": "pkg-0725619e7ef9d082.enc",
+  "sha256": "0725619e7ef9d082db2c537415c5fd08e38773f3fa7bb70eef6deda0b5a8dac1",
+  "size": 292003,
+  "iv": "RGKnCC8NMRcRR/cL",
+  "key": "LE+FzWIN+hfgM1VhbG92Z7VYPgM/0scHm9q6uHDczek=",
+  "notes": "拿掉側邊把手與快捷面板；頂列新增設定齒輪一按開設定；頂列純圖標無文字（返回三角形/首頁圓形/最近方形/全螢幕/設定齒輪，時間保留數字）；靜音與檢查更新移到設定頁最上方",
+  "signature": "MEUCIQCK6+tYBHXMm+xJNaxcUrq07gQ9qIu1roerPgpW9b/dPQIgYQsZB9OHZFy4AFKGLlWN9DTlOANphF2Z3/QLnDRIQ4g="
 }
