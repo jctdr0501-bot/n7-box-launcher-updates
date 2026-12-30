@@ -1,11 +1,11 @@
 {
-  "version": "1.2.2",
-  "versionCode": 12020,
-  "file": "pkg-ea125bbdbf7ff485.enc",
-  "sha256": "ea125bbdbf7ff4855b0bb0476283284deac24d2bd2fec05fdc3a4a25c5205d98",
-  "size": 283811,
-  "iv": "0gFLt1fZ2MqrEBHH",
-  "key": "VBxPnrIjqIShNZKaIl0fTPeoQ3EHsJAnjpz3k9BHTQw=",
-  "notes": "頂列常駐列新增全螢幕開關：返回/首頁/最近/全螢幕+時間，分屏顯示全螢幕、全螢幕時綠底恢復分屏，點按切換，頂列不消失",
-  "signature": "MEYCIQD7bbr/UqBNAuiSuH6MpTzJh/AsJa6jyEixq2rHz2bk9AIhAIsztsuR7wJgCo+ixhr6Qq0p05Y4NKXI88s8NRM6dbOm"
+  "version": "1.2.3",
+  "versionCode": 12030,
+  "file": "pkg-d4623a130313521f.enc",
+  "sha256": "d4623a130313521f5501f7f1668339717567e7694c30b4a1cd9af9e727a8b9e1",
+  "size": 292003,
+  "iv": "pKtJrPBaAl0Vk7bE",
+  "key": "VALrby9JtTuARM44PqnFw1EyaokSau/etqTlFlx3NLw=",
+  "notes": "修正上下顛倒：導航先開佔上區、桌面再進下區，顛倒自動交換；權限未開桌面大橫幅引導開啟頂列快捷鍵",
+  "signature": "MEYCIQCjgf+GP8/i9XHYmVjVXFgBn9ZCN+hVNZLTgUsarUOsIAIhAMLSFAtUfOAaW4jbEndKxf6jW0XbLek42jkRTsBddfoJ"
 }
